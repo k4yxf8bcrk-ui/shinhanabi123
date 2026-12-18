@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-11-25T02:59:14.583Z",
+  "generatedAt": "2026-12-18T01:52:44.641Z",
   "records": [
     {
       "date": "2025-09-11",
@@ -18955,72 +18955,969 @@
       "bbProb": 371.4,
       "rbProb": 520,
       "collectedAt": "2026-11-25T02:41:14.430Z"
+    },
+    {
+      "date": "2026-11-25",
+      "weekday": "水",
+      "machineNo": "3232",
+      "games": 6812,
+      "diff": 2611,
+      "bb": 31,
+      "rb": 26,
+      "totalProb": 119.5,
+      "bbProb": 219.7,
+      "rbProb": 262,
+      "collectedAt": "2026-12-18T01:22:13.964Z"
+    },
+    {
+      "date": "2026-11-25",
+      "weekday": "水",
+      "machineNo": "3233",
+      "games": 2556,
+      "diff": 1092,
+      "bb": 12,
+      "rb": 11,
+      "totalProb": 111.1,
+      "bbProb": 213,
+      "rbProb": 232.4,
+      "collectedAt": "2026-12-18T01:22:13.964Z"
+    },
+    {
+      "date": "2026-11-25",
+      "weekday": "水",
+      "machineNo": "3235",
+      "games": 3205,
+      "diff": 517,
+      "bb": 14,
+      "rb": 7,
+      "totalProb": 152.6,
+      "bbProb": 228.9,
+      "rbProb": 457.9,
+      "collectedAt": "2026-12-18T01:22:13.964Z"
+    },
+    {
+      "date": "2026-11-26",
+      "weekday": "木",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:22:51.937Z"
+    },
+    {
+      "date": "2026-11-26",
+      "weekday": "木",
+      "machineNo": "3233",
+      "games": 726,
+      "diff": -894,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:22:51.937Z"
+    },
+    {
+      "date": "2026-11-26",
+      "weekday": "木",
+      "machineNo": "3235",
+      "games": 3972,
+      "diff": -175,
+      "bb": 12,
+      "rb": 12,
+      "totalProb": 165.5,
+      "bbProb": 331,
+      "rbProb": 331,
+      "collectedAt": "2026-12-18T01:22:51.937Z"
+    },
+    {
+      "date": "2026-11-27",
+      "weekday": "金",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:23:31.588Z"
+    },
+    {
+      "date": "2026-11-27",
+      "weekday": "金",
+      "machineNo": "3233",
+      "games": 6575,
+      "diff": 858,
+      "bb": 26,
+      "rb": 17,
+      "totalProb": 152.9,
+      "bbProb": 252.9,
+      "rbProb": 386.8,
+      "collectedAt": "2026-12-18T01:23:31.588Z"
+    },
+    {
+      "date": "2026-11-27",
+      "weekday": "金",
+      "machineNo": "3235",
+      "games": 4324,
+      "diff": -717,
+      "bb": 10,
+      "rb": 16,
+      "totalProb": 166.3,
+      "bbProb": 432.4,
+      "rbProb": 270.2,
+      "collectedAt": "2026-12-18T01:23:31.588Z"
+    },
+    {
+      "date": "2026-11-28",
+      "weekday": "土",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:24:10.323Z"
+    },
+    {
+      "date": "2026-11-28",
+      "weekday": "土",
+      "machineNo": "3233",
+      "games": 4905,
+      "diff": 228,
+      "bb": 17,
+      "rb": 12,
+      "totalProb": 169.1,
+      "bbProb": 288.5,
+      "rbProb": 408.8,
+      "collectedAt": "2026-12-18T01:24:10.323Z"
+    },
+    {
+      "date": "2026-11-28",
+      "weekday": "土",
+      "machineNo": "3235",
+      "games": 7359,
+      "diff": 683,
+      "bb": 24,
+      "rb": 28,
+      "totalProb": 141.5,
+      "bbProb": 306.6,
+      "rbProb": 262.8,
+      "collectedAt": "2026-12-18T01:24:10.323Z"
+    },
+    {
+      "date": "2026-11-29",
+      "weekday": "日",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:24:48.482Z"
+    },
+    {
+      "date": "2026-11-29",
+      "weekday": "日",
+      "machineNo": "3233",
+      "games": 1563,
+      "diff": -983,
+      "bb": 3,
+      "rb": 3,
+      "totalProb": 260.5,
+      "bbProb": 521,
+      "rbProb": 521,
+      "collectedAt": "2026-12-18T01:24:48.482Z"
+    },
+    {
+      "date": "2026-11-29",
+      "weekday": "日",
+      "machineNo": "3235",
+      "games": 4789,
+      "diff": 142,
+      "bb": 15,
+      "rb": 14,
+      "totalProb": 165.1,
+      "bbProb": 319.3,
+      "rbProb": 342.1,
+      "collectedAt": "2026-12-18T01:24:48.482Z"
+    },
+    {
+      "date": "2026-11-30",
+      "weekday": "月",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:25:26.682Z"
+    },
+    {
+      "date": "2026-11-30",
+      "weekday": "月",
+      "machineNo": "3233",
+      "games": 5090,
+      "diff": -583,
+      "bb": 16,
+      "rb": 14,
+      "totalProb": 169.7,
+      "bbProb": 318.1,
+      "rbProb": 363.6,
+      "collectedAt": "2026-12-18T01:25:26.682Z"
+    },
+    {
+      "date": "2026-11-30",
+      "weekday": "月",
+      "machineNo": "3235",
+      "games": 2887,
+      "diff": 239,
+      "bb": 10,
+      "rb": 7,
+      "totalProb": 169.8,
+      "bbProb": 288.7,
+      "rbProb": 412.4,
+      "collectedAt": "2026-12-18T01:25:26.682Z"
+    },
+    {
+      "date": "2026-12-01",
+      "weekday": "火",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:26:03.665Z"
+    },
+    {
+      "date": "2026-12-01",
+      "weekday": "火",
+      "machineNo": "3233",
+      "games": 4121,
+      "diff": 828,
+      "bb": 15,
+      "rb": 16,
+      "totalProb": 132.9,
+      "bbProb": 274.7,
+      "rbProb": 257.6,
+      "collectedAt": "2026-12-18T01:26:03.665Z"
+    },
+    {
+      "date": "2026-12-01",
+      "weekday": "火",
+      "machineNo": "3235",
+      "games": 3859,
+      "diff": 2122,
+      "bb": 23,
+      "rb": 6,
+      "totalProb": 133.1,
+      "bbProb": 167.8,
+      "rbProb": 643.2,
+      "collectedAt": "2026-12-18T01:26:03.665Z"
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": "水",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:26:42.337Z"
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": "水",
+      "machineNo": "3233",
+      "games": 2267,
+      "diff": -794,
+      "bb": 3,
+      "rb": 9,
+      "totalProb": 188.9,
+      "bbProb": 755.7,
+      "rbProb": 251.9,
+      "collectedAt": "2026-12-18T01:26:42.337Z"
+    },
+    {
+      "date": "2026-12-02",
+      "weekday": "水",
+      "machineNo": "3235",
+      "games": 7300,
+      "diff": -1108,
+      "bb": 22,
+      "rb": 19,
+      "totalProb": 178,
+      "bbProb": 331.8,
+      "rbProb": 384.2,
+      "collectedAt": "2026-12-18T01:26:42.337Z"
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "木",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:27:19.882Z"
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "木",
+      "machineNo": "3233",
+      "games": 6661,
+      "diff": 1025,
+      "bb": 26,
+      "rb": 20,
+      "totalProb": 144.8,
+      "bbProb": 256.2,
+      "rbProb": 333,
+      "collectedAt": "2026-12-18T01:27:19.882Z"
+    },
+    {
+      "date": "2026-12-03",
+      "weekday": "木",
+      "machineNo": "3235",
+      "games": 5350,
+      "diff": 1342,
+      "bb": 23,
+      "rb": 18,
+      "totalProb": 130.5,
+      "bbProb": 232.6,
+      "rbProb": 297.2,
+      "collectedAt": "2026-12-18T01:27:19.882Z"
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "金",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:27:57.724Z"
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "金",
+      "machineNo": "3233",
+      "games": 1950,
+      "diff": -1025,
+      "bb": 5,
+      "rb": 3,
+      "totalProb": 243.8,
+      "bbProb": 390,
+      "rbProb": 650,
+      "collectedAt": "2026-12-18T01:27:57.724Z"
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "金",
+      "machineNo": "3235",
+      "games": 9062,
+      "diff": -450,
+      "bb": 26,
+      "rb": 26,
+      "totalProb": 174.3,
+      "bbProb": 348.5,
+      "rbProb": 348.5,
+      "collectedAt": "2026-12-18T01:27:57.724Z"
+    },
+    {
+      "date": "2026-12-05",
+      "weekday": "土",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:28:36.305Z"
+    },
+    {
+      "date": "2026-12-05",
+      "weekday": "土",
+      "machineNo": "3233",
+      "games": 7116,
+      "diff": 1233,
+      "bb": 26,
+      "rb": 26,
+      "totalProb": 136.8,
+      "bbProb": 273.7,
+      "rbProb": 273.7,
+      "collectedAt": "2026-12-18T01:28:36.305Z"
+    },
+    {
+      "date": "2026-12-05",
+      "weekday": "土",
+      "machineNo": "3235",
+      "games": 4516,
+      "diff": -761,
+      "bb": 10,
+      "rb": 18,
+      "totalProb": 161.3,
+      "bbProb": 451.6,
+      "rbProb": 250.9,
+      "collectedAt": "2026-12-18T01:28:36.305Z"
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "日",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:29:13.942Z"
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "日",
+      "machineNo": "3233",
+      "games": 4494,
+      "diff": 375,
+      "bb": 15,
+      "rb": 17,
+      "totalProb": 140.4,
+      "bbProb": 299.6,
+      "rbProb": 264.4,
+      "collectedAt": "2026-12-18T01:29:13.942Z"
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "日",
+      "machineNo": "3235",
+      "games": 4999,
+      "diff": 775,
+      "bb": 18,
+      "rb": 16,
+      "totalProb": 147,
+      "bbProb": 277.7,
+      "rbProb": 312.4,
+      "collectedAt": "2026-12-18T01:29:13.942Z"
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "月",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:29:52.299Z"
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "月",
+      "machineNo": "3233",
+      "games": 2212,
+      "diff": -594,
+      "bb": 7,
+      "rb": 5,
+      "totalProb": 184.3,
+      "bbProb": 316,
+      "rbProb": 442.4,
+      "collectedAt": "2026-12-18T01:29:52.299Z"
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "月",
+      "machineNo": "3235",
+      "games": 6132,
+      "diff": 1375,
+      "bb": 25,
+      "rb": 18,
+      "totalProb": 142.6,
+      "bbProb": 245.3,
+      "rbProb": 340.7,
+      "collectedAt": "2026-12-18T01:29:52.299Z"
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "火",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:30:29.638Z"
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "火",
+      "machineNo": "3233",
+      "games": 7737,
+      "diff": -692,
+      "bb": 23,
+      "rb": 24,
+      "totalProb": 164.6,
+      "bbProb": 336.4,
+      "rbProb": 322.4,
+      "collectedAt": "2026-12-18T01:30:29.638Z"
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "火",
+      "machineNo": "3235",
+      "games": 3937,
+      "diff": 1242,
+      "bb": 19,
+      "rb": 8,
+      "totalProb": 145.8,
+      "bbProb": 207.2,
+      "rbProb": 492.1,
+      "collectedAt": "2026-12-18T01:30:29.638Z"
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "水",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:31:06.349Z"
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "水",
+      "machineNo": "3233",
+      "games": 4493,
+      "diff": -917,
+      "bb": 12,
+      "rb": 15,
+      "totalProb": 166.4,
+      "bbProb": 374.4,
+      "rbProb": 299.5,
+      "collectedAt": "2026-12-18T01:31:06.349Z"
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "水",
+      "machineNo": "3235",
+      "games": 2105,
+      "diff": -172,
+      "bb": 7,
+      "rb": 6,
+      "totalProb": 161.9,
+      "bbProb": 300.7,
+      "rbProb": 350.8,
+      "collectedAt": "2026-12-18T01:31:06.349Z"
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "木",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:31:43.737Z"
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "木",
+      "machineNo": "3233",
+      "games": 2481,
+      "diff": 272,
+      "bb": 10,
+      "rb": 5,
+      "totalProb": 165.4,
+      "bbProb": 248.1,
+      "rbProb": 496.2,
+      "collectedAt": "2026-12-18T01:31:43.737Z"
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "木",
+      "machineNo": "3235",
+      "games": 4218,
+      "diff": 628,
+      "bb": 16,
+      "rb": 9,
+      "totalProb": 168.7,
+      "bbProb": 263.6,
+      "rbProb": 468.7,
+      "collectedAt": "2026-12-18T01:31:43.737Z"
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "金",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:32:22.582Z"
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "金",
+      "machineNo": "3233",
+      "games": 4212,
+      "diff": 183,
+      "bb": 16,
+      "rb": 11,
+      "totalProb": 156,
+      "bbProb": 263.2,
+      "rbProb": 382.9,
+      "collectedAt": "2026-12-18T01:32:22.582Z"
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "金",
+      "machineNo": "3235",
+      "games": 7981,
+      "diff": 2322,
+      "bb": 40,
+      "rb": 14,
+      "totalProb": 147.8,
+      "bbProb": 199.5,
+      "rbProb": 570.1,
+      "collectedAt": "2026-12-18T01:32:22.582Z"
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": "土",
+      "machineNo": "3232",
+      "games": 0,
+      "diff": 0,
+      "bb": 0,
+      "rb": 0,
+      "totalProb": 0,
+      "bbProb": 0,
+      "rbProb": 0,
+      "collectedAt": "2026-12-18T01:33:00.340Z"
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": "土",
+      "machineNo": "3233",
+      "games": 5382,
+      "diff": -383,
+      "bb": 17,
+      "rb": 14,
+      "totalProb": 173.6,
+      "bbProb": 316.6,
+      "rbProb": 384.4,
+      "collectedAt": "2026-12-18T01:33:00.340Z"
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": "土",
+      "machineNo": "3235",
+      "games": 2757,
+      "diff": -139,
+      "bb": 10,
+      "rb": 4,
+      "totalProb": 196.9,
+      "bbProb": 275.7,
+      "rbProb": 689.2,
+      "collectedAt": "2026-12-18T01:33:00.340Z"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "日",
+      "machineNo": "3232",
+      "games": 8959,
+      "diff": 2847,
+      "bb": 37,
+      "rb": 32,
+      "totalProb": 129.8,
+      "bbProb": 242.1,
+      "rbProb": 280,
+      "collectedAt": "2026-12-18T01:33:38.954Z"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "日",
+      "machineNo": "3233",
+      "games": 1588,
+      "diff": -550,
+      "bb": 5,
+      "rb": 3,
+      "totalProb": 198.5,
+      "bbProb": 317.6,
+      "rbProb": 529.3,
+      "collectedAt": "2026-12-18T01:33:38.954Z"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "日",
+      "machineNo": "3235",
+      "games": 3178,
+      "diff": -1308,
+      "bb": 6,
+      "rb": 7,
+      "totalProb": 244.5,
+      "bbProb": 529.7,
+      "rbProb": 454,
+      "collectedAt": "2026-12-18T01:33:38.954Z"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "月",
+      "machineNo": "3232",
+      "games": 946,
+      "diff": -283,
+      "bb": 3,
+      "rb": 1,
+      "totalProb": 236.5,
+      "bbProb": 315.3,
+      "rbProb": 946,
+      "collectedAt": "2026-12-18T01:34:16.591Z"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "月",
+      "machineNo": "3233",
+      "games": 787,
+      "diff": -594,
+      "bb": 1,
+      "rb": 1,
+      "totalProb": 393.5,
+      "bbProb": 787,
+      "rbProb": 787,
+      "collectedAt": "2026-12-18T01:34:16.591Z"
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "月",
+      "machineNo": "3235",
+      "games": 4252,
+      "diff": 439,
+      "bb": 14,
+      "rb": 17,
+      "totalProb": 137.2,
+      "bbProb": 303.7,
+      "rbProb": 250.1,
+      "collectedAt": "2026-12-18T01:34:16.591Z"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "火",
+      "machineNo": "3232",
+      "games": 2547,
+      "diff": 1458,
+      "bb": 13,
+      "rb": 11,
+      "totalProb": 106.1,
+      "bbProb": 195.9,
+      "rbProb": 231.5,
+      "collectedAt": "2026-12-18T01:34:54.480Z"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "火",
+      "machineNo": "3233",
+      "games": 3275,
+      "diff": 658,
+      "bb": 12,
+      "rb": 9,
+      "totalProb": 156,
+      "bbProb": 272.9,
+      "rbProb": 363.9,
+      "collectedAt": "2026-12-18T01:34:54.480Z"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "火",
+      "machineNo": "3235",
+      "games": 6422,
+      "diff": 1558,
+      "bb": 25,
+      "rb": 27,
+      "totalProb": 123.5,
+      "bbProb": 256.9,
+      "rbProb": 237.9,
+      "collectedAt": "2026-12-18T01:34:54.480Z"
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "水",
+      "machineNo": "3232",
+      "games": 1182,
+      "diff": -872,
+      "bb": 2,
+      "rb": 1,
+      "totalProb": 394,
+      "bbProb": 591,
+      "rbProb": 1182,
+      "collectedAt": "2026-12-18T01:35:32.386Z"
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "水",
+      "machineNo": "3233",
+      "games": 1236,
+      "diff": -406,
+      "bb": 2,
+      "rb": 4,
+      "totalProb": 206,
+      "bbProb": 618,
+      "rbProb": 309,
+      "collectedAt": "2026-12-18T01:35:32.386Z"
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "水",
+      "machineNo": "3235",
+      "games": 6468,
+      "diff": -475,
+      "bb": 21,
+      "rb": 20,
+      "totalProb": 157.8,
+      "bbProb": 308,
+      "rbProb": 323.4,
+      "collectedAt": "2026-12-18T01:35:32.386Z"
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "木",
+      "machineNo": "3232",
+      "games": 2552,
+      "diff": -728,
+      "bb": 6,
+      "rb": 8,
+      "totalProb": 182.3,
+      "bbProb": 425.3,
+      "rbProb": 319,
+      "collectedAt": "2026-12-18T01:36:09.333Z"
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "木",
+      "machineNo": "3233",
+      "games": 2824,
+      "diff": 875,
+      "bb": 12,
+      "rb": 8,
+      "totalProb": 141.2,
+      "bbProb": 235.3,
+      "rbProb": 353,
+      "collectedAt": "2026-12-18T01:36:09.333Z"
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "木",
+      "machineNo": "3235",
+      "games": 4342,
+      "diff": -350,
+      "bb": 11,
+      "rb": 14,
+      "totalProb": 173.7,
+      "bbProb": 394.7,
+      "rbProb": 310.1,
+      "collectedAt": "2026-12-18T01:36:09.333Z"
     }
   ],
   "aiAnalysis": {
-    "generatedAt": "2026-11-25T02:59:11.489Z",
-    "sourceLatestDate": "2026-11-24",
-    "targetDate": "2026-11-25",
-    "summary": "30日グラフで強い右肩上がりを示し、直近7日・30日実績も好調な3235番台を最上位と評価。全台水曜の過去平均がマイナス傾向にある点は補助的注意要素です。",
+    "generatedAt": "2026-12-18T01:52:42.907Z",
+    "sourceLatestDate": "2026-12-17",
+    "targetDate": "2026-12-18",
+    "summary": "3235番台がグラフ右肩上がりかつ高値圏で優位。3233番台は連勝翌日の実績が良好。3232番台は直近30日の勝率が低くマイナス寄りです。",
     "ranking": [
       {
         "machineNo": "3235",
-        "view": "直近30日の勝率60%・平均+420枚と好調。高値圏からの反落はあるが全体傾向は強力。",
-        "weekdayTrend": "水曜は勝率33.9%・平均-30枚と苦手傾向だが、金・土曜は好成績。",
-        "streakView": "11/24に1日下降（-817枚）。過去同条件の翌日勝率は44.6%、平均+154枚。",
-        "recentView": "直近7日勝率71.4%（平均+399枚）、末尾5日で平均+371枚と好調。",
-        "graphTrend": "強右肩上がりで高値圏93.9%に位置。直近3日平均-157枚と悪化加速も戻り12600枚と力強い。",
+        "view": "高値圏を維持し、直近30日の勝率60%と全体傾向が良好な中立台。",
+        "weekdayTrend": "金曜は勝率51.5%と平均177枚。水曜（33.3%）に比べ得意傾向。",
+        "streakView": "2日下降（-825枚）中。2日下降後の翌日は勝率54.7%・平均207枚。",
+        "recentView": "直近7日勝率42.9%、30日勝率60%と中長期で良好な推移。",
+        "graphTrend": "3日平均244枚、7日平均292枚。高値から-825枚下落も位置92.7%の高値圏。",
         "confidence": "高め",
         "plusFactors": [
-          "直近7日勝率71.4%・平均+399枚と好調",
-          "末尾5日で平均+371枚の実績"
+          "直近30日の勝率60%と高水準",
+          "グラフは右肩上がりで上昇加速の展開"
         ],
         "minusFactors": [
-          "対象の水曜日が勝率33.9%・平均-30枚",
-          "直近3日でモメンタム悪化加速"
-        ]
-      },
-      {
-        "machineNo": "3232",
-        "view": "高値圏98.3%に位置し直近もプラス維持。水曜の低迷が補助的な懸念点。",
-        "weekdayTrend": "水曜は勝率32.3%・平均-1枚と振るわず。日・土曜が得意傾向。",
-        "streakView": "11/24に1日上昇（+75枚）。過去同条件の翌日勝率は45.7%、平均+108枚。",
-        "recentView": "直近7日勝率57.1%（平均+324枚）、30日も勝率53.3%と安定。",
-        "graphTrend": "強い右肩上がりで高値圏。直近3日平均-67枚でモメンタム悪化加速も下落幅は小さめ。",
-        "confidence": "高め",
-        "plusFactors": [
-          "直近7日平均+324枚・30日平均+354枚",
-          "高値からの下落幅が-202枚と軽微"
-        ],
-        "minusFactors": [
-          "対象の水曜日が勝率32.3%と低め",
-          "直近3日の短期傾斜がマイナス"
+          "現在2日連続下降中",
+          "直近7日の勝率は42.9%とやや低下"
         ]
       },
       {
         "machineNo": "3233",
-        "view": "直近7日平均+542枚と勢いがありの上昇加速中だが、水曜実績の低さが脚を引っ張る。",
-        "weekdayTrend": "水曜は平均-106枚と苦手。日・月・土曜は勝率50%超えと得意傾向。",
-        "streakView": "11/24に1日下降（-717枚）。過去同条件の翌日勝率は44.1%、平均+89枚。",
-        "recentView": "直近7日は勝率57.1%・平均+542枚と優秀。末尾5日は平均+316枚。",
-        "graphTrend": "強右肩上がりで上昇加速。直近3日平均+916枚、7日平均+542枚と勢いがある。",
+        "view": "中間圏で横ばい傾向。連勝翌日の過去データが比較的安定。",
+        "weekdayTrend": "金曜は勝率47.0%。土曜（54.5%）や日曜に比べると中立的。",
+        "streakView": "1日上昇（+875枚）中。1日上昇後の翌日は勝率47.3%・平均272枚。",
+        "recentView": "直近7日勝率42.9%、30日勝率50%と標準的な水準。",
+        "graphTrend": "3日平均376枚に対し7日平均-31枚。安値から3006枚反発し中間圏を推移。",
         "confidence": "高め",
         "plusFactors": [
-          "直近7日平均+542枚と高い出力",
-          "グラフは上昇加速傾向を維持"
+          "1日上昇後の翌日平均差枚が+272枚",
+          "上昇加速のモメンタムを記録"
         ],
         "minusFactors": [
-          "水曜の平均差枚が-106枚と凹み傾向",
-          "末尾5日の勝率が39.5%と低め"
+          "直近7日平均差枚がマイナス圏（-31枚）",
+          "高値から-2148枚の下落幅が存在"
+        ]
+      },
+      {
+        "machineNo": "3232",
+        "view": "強い右肩上がり後の調整局面。直近30日勝率の低さが懸念点。",
+        "weekdayTrend": "金曜は勝率36.4%と控えめ。日曜（48.5%）が得意な傾向。",
+        "streakView": "2日下降（-1600枚）中。2日下降後の翌日は勝率43.3%・平均116枚。",
+        "recentView": "直近7日勝率28.6%、30日勝率23.3%と低調な挙動。",
+        "graphTrend": "3日平均-47枚、7日平均346枚。モメンタム悪化加速も位置82%の高値圏。",
+        "confidence": "高め",
+        "plusFactors": [
+          "7日平均差枚が+346枚と高水準",
+          "安値から7304枚の大きな戻り実績"
+        ],
+        "minusFactors": [
+          "直近30日の勝率が23.3%と低迷",
+          "2日下降で-1600枚の下落と悪化加速"
         ]
       }
     ],
     "watchPoints": [
-      "全台共通で「強い右肩上がり」かつ高値圏に位置するグラフ形状",
-      "対象の水曜日は3台とも過去平均差枚がマイナス評価",
-      "直近7日間の平均差枚は3台とも+300枚以上と高水準"
+      "3235番台の高値圏維持と2日下降からの復調有無",
+      "3233番台の1日上昇後の高平均差枚推移",
+      "3232番台の直近30日低勝率からの脱却傾向"
     ],
-    "caution": "すべての台が全般的・直近で好調な反面、水曜日の過去集計ではマイナス傾向を示しています。曜日は補助指標としつつ、高値圏での急な反落リスクに留意してください。"
+    "caution": "集計データに基づく客観的傾向の分析であり、未来の出玉や挙動を確定するものではありません。連続データのサンプル数や直近の急激な下落幅に留意してください。"
   },
   "aiHistory": [
     {
@@ -19574,9 +20471,51 @@
       "targetDate": "2026-11-20"
     },
     {
-      "targetDate": "2026-11-25",
-      "sourceLatestDate": "2026-11-24",
       "generatedAt": "2026-11-25T02:59:11.489Z",
+      "predictions": [
+        {
+          "confidence": "高め",
+          "label": "中立",
+          "machineNo": "3235",
+          "score": 52.8
+        },
+        {
+          "confidence": "高め",
+          "label": "中立",
+          "machineNo": "3232",
+          "score": 48.4
+        },
+        {
+          "confidence": "高め",
+          "label": "中立",
+          "machineNo": "3233",
+          "score": 47.7
+        }
+      ],
+      "ranking": [
+        {
+          "confidence": "高め",
+          "machineNo": "3235",
+          "rank": 1
+        },
+        {
+          "confidence": "高め",
+          "machineNo": "3232",
+          "rank": 2
+        },
+        {
+          "confidence": "高め",
+          "machineNo": "3233",
+          "rank": 3
+        }
+      ],
+      "sourceLatestDate": "2026-11-24",
+      "targetDate": "2026-11-25"
+    },
+    {
+      "targetDate": "2026-12-18",
+      "sourceLatestDate": "2026-12-17",
+      "generatedAt": "2026-12-18T01:52:42.907Z",
       "ranking": [
         {
           "machineNo": "3235",
@@ -19584,12 +20523,12 @@
           "confidence": "高め"
         },
         {
-          "machineNo": "3232",
+          "machineNo": "3233",
           "rank": 2,
           "confidence": "高め"
         },
         {
-          "machineNo": "3233",
+          "machineNo": "3232",
           "rank": 3,
           "confidence": "高め"
         }
@@ -19597,36 +20536,48 @@
       "predictions": [
         {
           "machineNo": "3235",
-          "score": 52.8,
-          "label": "中立",
-          "confidence": "高め"
-        },
-        {
-          "machineNo": "3232",
-          "score": 48.4,
+          "score": 50.7,
           "label": "中立",
           "confidence": "高め"
         },
         {
           "machineNo": "3233",
-          "score": 47.7,
+          "score": 46.8,
           "label": "中立",
+          "confidence": "高め"
+        },
+        {
+          "machineNo": "3232",
+          "score": 35.9,
+          "label": "マイナス寄り",
           "confidence": "高め"
         }
       ]
     }
   ],
   "aiAccuracy": {
-    "evaluated": 14,
-    "plusHits": 5,
-    "plusRate": 0.35714285714285715,
+    "evaluated": 15,
+    "plusHits": 6,
+    "plusRate": 0.4,
     "bestHits": 3,
-    "bestRate": 0.21428571428571427,
-    "top2Hits": 9,
-    "top2Rate": 0.6428571428571429,
-    "avgTopDiff": 18.071428571428573,
+    "bestRate": 0.2,
+    "top2Hits": 10,
+    "top2Rate": 0.6666666666666666,
+    "avgTopDiff": 51.333333333333336,
     "pending": 1,
     "recent": [
+      {
+        "targetDate": "2026-11-25",
+        "topMachine": "3235",
+        "topDiff": 517,
+        "plusHit": true,
+        "bestHit": false,
+        "anyTop2Plus": true,
+        "actualBest": [
+          "3232"
+        ],
+        "generatedAt": "2026-11-25T02:59:11.489Z"
+      },
       {
         "targetDate": "2026-11-20",
         "topMachine": "3235",
@@ -19734,18 +20685,6 @@
           "3233"
         ],
         "generatedAt": "2026-10-20T22:55:22.440Z"
-      },
-      {
-        "targetDate": "2026-10-20",
-        "topMachine": "3235",
-        "topDiff": -1558,
-        "plusHit": false,
-        "bestHit": false,
-        "anyTop2Plus": false,
-        "actualBest": [
-          "3233"
-        ],
-        "generatedAt": "2026-10-20T00:38:18.292Z"
       }
     ]
   }
