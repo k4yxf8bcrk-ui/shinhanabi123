@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-25T02:59:14.583Z",
+  "updatedAt": "2026-12-18T01:52:44.641Z",
   "history": [
     {
       "generatedAt": "2026-10-13T23:02:15.128Z",
@@ -553,9 +553,51 @@
       "targetDate": "2026-11-20"
     },
     {
-      "targetDate": "2026-11-25",
-      "sourceLatestDate": "2026-11-24",
       "generatedAt": "2026-11-25T02:59:11.489Z",
+      "predictions": [
+        {
+          "confidence": "高め",
+          "label": "中立",
+          "machineNo": "3235",
+          "score": 52.8
+        },
+        {
+          "confidence": "高め",
+          "label": "中立",
+          "machineNo": "3232",
+          "score": 48.4
+        },
+        {
+          "confidence": "高め",
+          "label": "中立",
+          "machineNo": "3233",
+          "score": 47.7
+        }
+      ],
+      "ranking": [
+        {
+          "confidence": "高め",
+          "machineNo": "3235",
+          "rank": 1
+        },
+        {
+          "confidence": "高め",
+          "machineNo": "3232",
+          "rank": 2
+        },
+        {
+          "confidence": "高め",
+          "machineNo": "3233",
+          "rank": 3
+        }
+      ],
+      "sourceLatestDate": "2026-11-24",
+      "targetDate": "2026-11-25"
+    },
+    {
+      "targetDate": "2026-12-18",
+      "sourceLatestDate": "2026-12-17",
+      "generatedAt": "2026-12-18T01:52:42.907Z",
       "ranking": [
         {
           "machineNo": "3235",
@@ -563,12 +605,12 @@
           "confidence": "高め"
         },
         {
-          "machineNo": "3232",
+          "machineNo": "3233",
           "rank": 2,
           "confidence": "高め"
         },
         {
-          "machineNo": "3233",
+          "machineNo": "3232",
           "rank": 3,
           "confidence": "高め"
         }
@@ -576,20 +618,20 @@
       "predictions": [
         {
           "machineNo": "3235",
-          "score": 52.8,
-          "label": "中立",
-          "confidence": "高め"
-        },
-        {
-          "machineNo": "3232",
-          "score": 48.4,
+          "score": 50.7,
           "label": "中立",
           "confidence": "高め"
         },
         {
           "machineNo": "3233",
-          "score": 47.7,
+          "score": 46.8,
           "label": "中立",
+          "confidence": "高め"
+        },
+        {
+          "machineNo": "3232",
+          "score": 35.9,
+          "label": "マイナス寄り",
           "confidence": "高め"
         }
       ]
